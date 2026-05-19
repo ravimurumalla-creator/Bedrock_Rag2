@@ -1,0 +1,4 @@
+boto3 
+pypdf 
+faiss-cpu 
+python-dotenv
